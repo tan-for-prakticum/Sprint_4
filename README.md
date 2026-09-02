@@ -1,7 +1,8 @@
 Тесты для тестирования BooksCollectors
 
-1. test_add_new_book_book_name_added 
-проверка добавления новой книги в список книг
+1. test_add_new_book_book_name_length_book_added 
+проверка добавления новой книги в список книг, согласно ГЗ длины названия книги 
+в тесте использована параметризация
 2. test_set_book_genre_existing_book_genre_set
 проверка установки жанра для добавленной книги
 3. test_get_book_genre_existing_book_genre_received
